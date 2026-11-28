@@ -1,0 +1,1208 @@
+Найдено модулей: 402
+
+1. AMD 4GB DDR4 SODIMM PC4-19200 [R744G2400S1S-UO]
+   70.00 Br за 4 ГБ = 17.50 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2400s1suo
+2. Kingston 8GB DDR4 SODIMM PC4-25600 KVR32S22S6/8
+   140.77 Br за 8 ГБ = 17.60 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32s22s68
+3. Apacer 16GB DDR4 SODIMM PC4-21300 AS16GGB26CRBBGH
+   315.62 Br за 16 ГБ = 19.73 Br/ГБ
+   https://catalog.onliner.by/dram/apacer/as16ggb26crbbgh
+4. Netac Basic 16GB DDR4 SODIMM PC4-21300 NTBSD4N26SP-16
+   333.64 Br за 16 ГБ = 20.85 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4n26sp16
+5. AMD Radeon R7 32GB DDR4 SODIMM PC4-21300 R7432G2606S2S-U
+   735.32 Br за 32 ГБ = 22.98 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7432g2606s2su
+6. AMD Radeon R7 Performance 16GB DDR4 SODIMM PC4-21300 R7416G2606S2SUO
+   370.89 Br за 16 ГБ = 23.18 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2606s2suo
+7. AMD Radeon R7 8GB DDR4 SODIMM PC4-21300 R748G2606S2S-U
+   189.00 Br за 8 ГБ = 23.62 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2606s2su
+8. Patriot Signature Line 16GB DDR4 PC4-21300 PSD416G26662H
+   384.81 Br за 16 ГБ = 24.05 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g26662h
+9. Hikvision 8GB DDR4 PC4-21300 HKED4081CBA1D0ZA1
+   193.90 Br за 8 ГБ = 24.24 Br/ГБ
+   https://catalog.onliner.by/dram/hikvision/hked4081cba1d0za
+10. AMD Radeon R7 Performance 16GB DDR4 PC4-19200 R7416G2400U2S-UO
+   390.00 Br за 16 ГБ = 24.38 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2400u2suo
+11. Samsung 4GB DDR4 SODIMM PC4-17000 [M471A5143EB0-CPB]
+   98.70 Br за 4 ГБ = 24.68 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m471a5143eb0cpb
+12. Foxline 8GB DDR4 PC4-25600 FL3200D4U22-8G
+   202.41 Br за 8 ГБ = 25.30 Br/ГБ
+   https://catalog.onliner.by/dram/foxline/fl3200d4u228g
+13. Netac Basic 16GB DDR4 SODIMM PC4-25600 NTBSD4N32SP-16
+   408.44 Br за 16 ГБ = 25.53 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4n32sp16
+14. Patriot Signature Line 16GB DDR4 PC4-21300 PSD416G26662
+   412.08 Br за 16 ГБ = 25.75 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g26662
+15. Foxline 8GB DDR4 SODIMM PC4-25600 FL3200D4S22-8G
+   209.05 Br за 8 ГБ = 26.13 Br/ГБ
+   https://catalog.onliner.by/dram/foxline/fl3200d4s228g
+16. AMD Radeon R9 Gamer Series 4GB DDR4 PC4-25600 R944G3206U2S-UO
+   105.44 Br за 4 ГБ = 26.36 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r944g3206u2suo
+17. AMD Radeon R7 Performance 4GB PC4-19200 R744G2400U1S-UO
+   105.54 Br за 4 ГБ = 26.39 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2400u1suo
+18. AMD Radeon R7 Performance 4GB DDR4 PC4-17000 [R744G2133U1S-UO]
+   105.54 Br за 4 ГБ = 26.39 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2133u1suo
+19. Netac Basic 16GB DDR4 PC4-21300 NTBSD4P26SP-16
+   423.80 Br за 16 ГБ = 26.49 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4p26sp16
+20. Patriot Signature Line 2x16GB DDR4 PC4-25600 PSD432G3200K
+   850.00 Br за 32 ГБ = 26.56 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd432g3200k
+21. AMD Radeon R7 Performance 4GB PC4-19200 R744G2400U1S-U
+   106.41 Br за 4 ГБ = 26.60 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2400u1su
+22. Netac Basic 8GB DDR4 PC4-21300 NTBSD4P26SP-08
+   213.49 Br за 8 ГБ = 26.69 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4p26sp08
+23. Patriot Signature Line 8GB DDR4 PC4-25600 PSD48G320081
+   214.10 Br за 8 ГБ = 26.76 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g320081
+24. Netac Basic 8GB DDR4 PC4-25600 NTBSD4P32SP-08
+   214.95 Br за 8 ГБ = 26.87 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4p32sp08
+25. AMD Radeon R7 Performance 8GB DDR4 PC4-17000 R748G2133U2S-UO
+   215.06 Br за 8 ГБ = 26.88 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2133u2suo
+26. Netac Basic 4GB DDR4 SODIMM PC4-21300 NTBSD4N26SP-04
+   107.65 Br за 4 ГБ = 26.91 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4n26sp04
+27. AMD Radeon R9 Gamer Series 8GB DDR4 PC4-25600 R948G3206U2S-U
+   215.61 Br за 8 ГБ = 26.95 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r948g3206u2su
+28. ExeGate HiPower 16GB DDR4 PC4-21300 EX288046RUS
+   431.91 Br за 16 ГБ = 26.99 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex288046rus
+29. Patriot Signature Line 16GB DDR4 SODIMM PC4-25600 PSD416G32002S
+   433.30 Br за 16 ГБ = 27.08 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g32002s
+30. Apacer 16GB DDR4 PC4-21300 AU16GGB26CQYBGH
+   434.74 Br за 16 ГБ = 27.17 Br/ГБ
+   https://catalog.onliner.by/dram/apacer/au16ggb26cqybgh
+31. Foxline 16GB DDR4 PC4-25600 FL3200D4U22-16G
+   434.80 Br за 16 ГБ = 27.18 Br/ГБ
+   https://catalog.onliner.by/dram/foxline/fl3200d4u2216g
+32. Foxline 16GB DDR4 SODIMM PC4-25600 FL3200D4S22-16G
+   434.85 Br за 16 ГБ = 27.18 Br/ГБ
+   https://catalog.onliner.by/dram/foxline/fl3200d4s2216g
+33. ExeGate 16GB DDR4 PC4-21300 EX283083RUS
+   435.88 Br за 16 ГБ = 27.24 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex283083rus
+34. ExeGate 8GB DDR4 PC4-21300 EX283082RUS
+   218.10 Br за 8 ГБ = 27.26 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex283082rus
+35. AMD Radeon R7 Performance 16GB DDR4 PC4-17000 R7416G2133U2S-UO
+   436.68 Br за 16 ГБ = 27.29 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2133u2suo
+36. ExeGate Value Special 16GB DDR4 PC4-21300 EX287014RUS
+   437.06 Br за 16 ГБ = 27.32 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex287014rus
+37. AMD Radeon R7 Performance 16GB DDR4 PC4-17000 R7416G2133U2S-U
+   437.10 Br за 16 ГБ = 27.32 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2133u2su
+38. AMD Radeon R7 Performance 16GB DDR4 PC4-21300 R7416G2606U2S-U
+   437.15 Br за 16 ГБ = 27.32 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2606u2su
+39. Samsung 8GB DDR4 SODIMM PC4-19200 [M471A1K43CB1-CRC]
+   218.84 Br за 8 ГБ = 27.36 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m471a1k43cb1crc
+40. Patriot Signature Line 16GB DDR4 PC4-25600 PSD416G32002
+   437.90 Br за 16 ГБ = 27.37 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g32002
+41. ExeGate Value Special 8GB DDR4 PC4-25600 EX297689RUS
+   219.18 Br за 8 ГБ = 27.40 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex297689rus
+42. AMD Radeon R7 Performance 16GB DDR4 PC4-21300 R7416G2606U2S-UO
+   439.26 Br за 16 ГБ = 27.45 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2606u2suo
+43. AMD 16GB DDR4 SODIMM PC4-19200 [R7416G2400S2S-UO]
+   439.86 Br за 16 ГБ = 27.49 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2400s2suo
+44. AMD Radeon R7 16GB DDR4 SODIMM PC4-21300 R7416G2606S2S-U
+   441.72 Br за 16 ГБ = 27.61 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7416g2606s2su
+45. AMD Radeon R7 Performance 4GB DDR4 PC4-21300 R744G2606U1S-UO
+   110.88 Br за 4 ГБ = 27.72 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2606u1suo
+46. AMD Radeon R9 Gamer Series 8GB DDR4 PC4-25600 R948G3206U2S-UO
+   221.91 Br за 8 ГБ = 27.74 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r948g3206u2suo
+47. AMD Entertainment 8GB DDR4 PC4-19200 R748G2400U2S-UO
+   222.01 Br за 8 ГБ = 27.75 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2400u2suo
+48. AMD Radeon R7 Performance 8GB DDR4 PC4-21300 R748G2606U2S-UO
+   222.01 Br за 8 ГБ = 27.75 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2606u2suo
+49. Apacer 8GB DDR4 PC4-21300 AU08GGB26CQYBGH
+   222.40 Br за 8 ГБ = 27.80 Br/ГБ
+   https://catalog.onliner.by/dram/apacer/au08ggb26cqybgh
+50. AMD Radeon R7 Performance 8GB DDR4 PC4-21300 R748G2606U2S-U
+   222.62 Br за 8 ГБ = 27.83 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2606u2su
+51. AMD Radeon R7 Performance 8GB DDR4 PC4-17000 R748G2133U2S-U
+   222.62 Br за 8 ГБ = 27.83 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2133u2su
+52. AMD Radeon R7 Performance 8GB PC4-19200 R748G2400U2S-U
+   222.67 Br за 8 ГБ = 27.83 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2400u2su
+53. AMD Radeon 16GB DDR4 SODIMM PC4-25600 R9416G3206S2S-UO
+   447.32 Br за 16 ГБ = 27.96 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9416g3206s2suo
+54. Netac Basic 16GB DDR4 PC4-25600 NTBSD4P32SP-16
+   447.71 Br за 16 ГБ = 27.98 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4p32sp16
+55. AMD Radeon 16GB DDR4 SODIMM PC4-25600 R9416G3206S2S-U
+   448.27 Br за 16 ГБ = 28.02 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9416g3206s2su
+56. Patriot Viper Steel 16GB DDR4 SODIMM PC4-21300 PVS416G266C8S
+   453.08 Br за 16 ГБ = 28.32 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g266c8s
+57. AMD Radeon R7 8GB DDR4 SODIMM 2133 МГц R748G2133S2S-UO
+   226.63 Br за 8 ГБ = 28.33 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2133s2suo
+58. AMD Radeon R7 Performance 8GB DDR4 SODIMM PC4-19200 R748G2400S2S-UO
+   226.68 Br за 8 ГБ = 28.34 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2400s2suo
+59. AMD Radeon R7 8GB DDR4 SODIMM PC4-21300 R748G2606S2S-UO
+   226.70 Br за 8 ГБ = 28.34 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2606s2suo
+60. G.Skill Aegis 8GB DDR4 PC4-25600 F4-3200C16S-8GIS
+   226.98 Br за 8 ГБ = 28.37 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16s8gis
+61. AMD Radeon R7 8GB DDR4 SODIMM PC4-17000 R748G2133S2S-U
+   227.35 Br за 8 ГБ = 28.42 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2133s2su
+62. ADATA XPG GAMMIX D20 16GB DDR4 PC4-25600 AX4U320016G16A-CBK20
+   455.70 Br за 16 ГБ = 28.48 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ax4u320016g16acb
+63. Netac Basic 4GB DDR4 PC4-21300 NTBSD4P26SP-04
+   114.63 Br за 4 ГБ = 28.66 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4p26sp04
+64. Samsung 8GB DDR4 PC4-25600 M378A1G44AB0-CWE
+   230.22 Br за 8 ГБ = 28.78 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m378a1g44ab0cwe
+65. Patriot Signature Line 32GB DDR4 SODIMM PSD432G32002S
+   921.24 Br за 32 ГБ = 28.79 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd432g32002s
+66. AMD Radeon R9 Gamer Series 2x8GB DDR4 PC4-25600 R9S416G3206U2K
+   461.42 Br за 16 ГБ = 28.84 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9s416g3206u2k
+67. AMD Radeon R7 Performance 32GB DDR4 PC4-21300 R7432G2606U2S-U
+   923.17 Br за 32 ГБ = 28.85 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7432g2606u2su
+68. Patriot Viper Steel 32GB DDR4 PC4-25600 PVS432G320C6
+   924.15 Br за 32 ГБ = 28.88 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs432g320c6
+69. Netac Basic 8GB DDR4 SODIMM PC4-21300 NTBSD4N26SP-08
+   231.42 Br за 8 ГБ = 28.93 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4n26sp08
+70. Patriot Signature Line 32GB DDR4 PC4-25600 PSD432G32002
+   930.00 Br за 32 ГБ = 29.06 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd432g32002
+71. Apacer 16GB DDR4 PC4-21300 AU16GGB26CRBBGH
+   465.60 Br за 16 ГБ = 29.10 Br/ГБ
+   https://catalog.onliner.by/dram/apacer/au16ggb26crbbgh
+72. Patriot Viper Steel 16GB DDR4 PC4-25600 PVS416G320C6
+   466.35 Br за 16 ГБ = 29.15 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g320c6
+73. Kingston ValueRam 8GB DDR4 SO-DIMM PC4-19200 [KVR24S17S8/8]
+   233.68 Br за 8 ГБ = 29.21 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr24s17s88
+74. Netac Basic 16GB DDR4 PC4-25600 NTBSD4P32SP-16J
+   468.24 Br за 16 ГБ = 29.27 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntbsd4p32sp16j
+75. ExeGate Value Special 8GB DDR4 PC4-21300 EX287013RUS
+   234.27 Br за 8 ГБ = 29.28 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex287013rus
+76. ExeGate HiPower 8GB DDR4 PC4-21300 EX288050RUS
+   234.48 Br за 8 ГБ = 29.31 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex288050rus
+77. Team Elite 8GB DDR4 PC4-25600 TED48G3200C2201
+   235.10 Br за 8 ГБ = 29.39 Br/ГБ
+   https://catalog.onliner.by/dram/team/ted48g3200c2201
+78. Patriot Signature Line 8GB DDR4 PC4-21300 PSD48G266681
+   235.67 Br за 8 ГБ = 29.46 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g266681
+79. ExeGate 8GB DDR4 PC4-19200 EX283085RUS
+   235.88 Br за 8 ГБ = 29.48 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex283085rus
+80. ExeGate Value Special 16GB DDR4 PC4-19200 EX287011RUS
+   472.11 Br за 16 ГБ = 29.51 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex287011rus
+81. Patriot Signature Line 2x8GB DDR4 PC4-25600 PSD416G3200K
+   472.75 Br за 16 ГБ = 29.55 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g3200k
+82. ExeGate HiPower 16GB DDR4 PC4-19200 EX288045RUS
+   473.19 Br за 16 ГБ = 29.57 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex288045rus
+83. Patriot Viper Steel 8GB DDR4 PC4-25600 PVS48G320C6
+   237.10 Br за 8 ГБ = 29.64 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs48g320c6
+84. Patriot 8GB DDR4 SODIMM PC4-25600 PSD48G32002S
+   237.81 Br за 8 ГБ = 29.73 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g32002s
+85. ExeGate HiPower 4GB DDR4 PC4-19200 EX288047RUS
+   119.13 Br за 4 ГБ = 29.78 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex288047rus
+86. AMD Radeon R9 Gamer Series 2x16GB DDR4 PC4-25600 R9S432G3206U2K
+   954.18 Br за 32 ГБ = 29.82 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9s432g3206u2k
+87. Patriot Signature Line 16GB DDR4 SODIMM PC4-21300 PSD416G26662S
+   477.95 Br за 16 ГБ = 29.87 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g26662s
+88. ExeGate HiPower 8GB DDR4 PC4-19200 EX288049RUS
+   239.22 Br за 8 ГБ = 29.90 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex288049rus
+89. ExeGate 4GB DDR4 PC4-21300 EX283081RUS
+   119.64 Br за 4 ГБ = 29.91 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex283081rus
+90. ExeGate HiPower 4GB DDR4 PC4-21300 EX288048RUS
+   119.94 Br за 4 ГБ = 29.98 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex288048rus
+91. Crucial 16GB DDR4 PC4-25600 CT16G4DFRA32A
+   479.83 Br за 16 ГБ = 29.99 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct16g4dfra32a
+92. AMD Radeon R9 Gamer Series 16GB DDR4 PC4-25600 R9416G3206U2S-U
+   480.17 Br за 16 ГБ = 30.01 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9416g3206u2su
+93. ADATA Premier 16GB DDR4 SODIMM PC4-21300 AD4S266616G19-SGN
+   481.00 Br за 16 ГБ = 30.06 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ad4s266616g19sgn
+94. G.Skill Aegis 16GB DDR4 PC4-25600 F4-3200C16S-16GIS
+   481.07 Br за 16 ГБ = 30.07 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16s16gis
+95. QUMO 8GB DDR4 PC4-21300 QUM4U-8G2666P19
+   241.05 Br за 8 ГБ = 30.13 Br/ГБ
+   https://catalog.onliner.by/dram/qumo/qum4u8g2666p19
+96. G.Skill Aegis 2x16GB DDR4 PC4-25600 F4-3200C16D-32GIS
+   964.26 Br за 32 ГБ = 30.13 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gis
+97. QUMO 16GB DDR4 PC4-21300 QUM4U-16G2666P19
+   482.65 Br за 16 ГБ = 30.17 Br/ГБ
+   https://catalog.onliner.by/dram/qumo/qum4u16g2666p19
+98. ExeGate Value Special 16GB DDR4 PC4-25600 EX297690RUS
+   482.69 Br за 16 ГБ = 30.17 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex297690rus
+99. Team Elite 16GB DDR4 PC4-25600 TED416G3200C2201
+   483.17 Br за 16 ГБ = 30.20 Br/ГБ
+   https://catalog.onliner.by/dram/team/ted416g3200c2201
+100. Patriot Signature Line 32GB DDR4 SODIMM PC4-21300 PSD432G26662S
+   969.94 Br за 32 ГБ = 30.31 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd432g26662s
+101. G.Skill Ripjaws 8GB DDR4 SODIMM PC4-25600 F4-3200C22S-8GRS
+   242.91 Br за 8 ГБ = 30.36 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c22s8grs
+102. Team Elite 16GB DDR4 SODIMM PC4-25600 TED416G3200C22-S01
+   486.00 Br за 16 ГБ = 30.38 Br/ГБ
+   https://catalog.onliner.by/dram/team/ted416g3200c22s0
+103. Kingston ValueRAM 16GB DDR4 PC4-21300 KVR26N19S8/16
+   488.30 Br за 16 ГБ = 30.52 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr26n19s816
+104. Samsung 8GB DDR4 PC4-25600 M378A1K43EB2-CWE
+   244.38 Br за 8 ГБ = 30.55 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m378a1k43eb2cwe
+105. G.Skill Ripjaws V 2x8GB DDR4 PC4-25600 [F4-3200C16D-16GVKB]
+   489.03 Br за 16 ГБ = 30.56 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d16gvkb
+106. Patriot Signature Line 16GB DDR4 SODIMM PC4-19200 PSD416G24002S
+   489.50 Br за 16 ГБ = 30.59 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g24002s
+107. ExeGate Value Special 8GB DDR4 PC4-19200 EX287010RUS
+   245.36 Br за 8 ГБ = 30.67 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex287010rus
+108. Patriot Signature Line 2x8GB DDR4 PC4-21300 PSD416G2666K
+   491.32 Br за 16 ГБ = 30.71 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g2666k
+109. ExeGate Value 16GB DDR4 PC4-19200 EX283086RUS
+   491.69 Br за 16 ГБ = 30.73 Br/ГБ
+   https://catalog.onliner.by/dram/exegate/ex283086rus
+110. AMD Radeon R9 Gamer Series 8GB DDR4 SODIMM PC4-25600 R948G3206S2S-U
+   245.85 Br за 8 ГБ = 30.73 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r948g3206s2su
+111. ADATA 8GB DDR4 PC4-21300 AD4U26668G19-SGN
+   246.27 Br за 8 ГБ = 30.78 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ad4u26668g19sgn
+112. Patriot Signature Line 8GB DDR4 SODIMM PC4-25600 PSD48G320081S
+   247.48 Br за 8 ГБ = 30.93 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g320081s
+113. Patriot Signature Line 8GB DDR4 SODIMM PC4-21300 PSD48G266681S
+   248.28 Br за 8 ГБ = 31.04 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g266681s
+114. AMD Radeon R9 Gamer Series 32GB DDR4 PC4-25600 R9432G3206U2S-U
+   994.43 Br за 32 ГБ = 31.08 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9432g3206u2su
+115. ADATA 16GB DDR4 PC4-25600 AD4U320016G22-SGN
+   497.54 Br за 16 ГБ = 31.10 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ad4u320016g22sgn
+116. Patriot Signature Line 16GB DDR4 SODIMM PC4-21300 PSD416G266681S
+   499.00 Br за 16 ГБ = 31.19 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g266681s
+117. Kingston ValueRAM 16GB DDR4 SODIMM PC4-23400 KVR29S21S8/16
+   499.64 Br за 16 ГБ = 31.23 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr29s21s816
+118. Silicon-Power 8ГБ DDR4 SODIMM 3200 МГц SP008GBSFU320X02
+   250.00 Br за 8 ГБ = 31.25 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp008gbsfu320x02
+119. G.Skill Ripjaws V 2x16GB DDR4 PC4-28800 F4-3600C18D-32GVK
+   1000.22 Br за 32 ГБ = 31.26 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c18d32gvk
+120. G.Skill Flare X 2x16GB DDR4 PC4-25600 F4-3200C16D-32GFX
+   1000.30 Br за 32 ГБ = 31.26 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gfx
+121. Patriot Viper Steel 16GB DDR4 PC4-28800 PVS416G360C8
+   501.47 Br за 16 ГБ = 31.34 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g360c8
+122. Patriot Signature Premium Line 2x32GB DDR4 PC4-25600 PSP464G3200KH1
+   2010.77 Br за 64 ГБ = 31.42 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp464g3200kh1
+123. Patriot Signature Line 16GB DDR4 SODIMM PC4-25600 PSD416G320081S
+   507.29 Br за 16 ГБ = 31.71 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g320081s
+124. Patriot Viper Elite II 2x8GB PC4-21300 PVE2416G266C6K
+   507.44 Br за 16 ГБ = 31.71 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2416g266c6k
+125. Patriot Viper Steel 8GB DDR4 PC4-28800 PVS48G360C8
+   253.77 Br за 8 ГБ = 31.72 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs48g360c8
+126. Patriot 8GB DDR4 SODIMM PC4-21300 PSD48G26662S
+   254.37 Br за 8 ГБ = 31.80 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g26662s
+127. Patriot Signature Line 16GB DDR4 PC4-19200 PSD416G240081
+   509.55 Br за 16 ГБ = 31.85 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g240081
+128. G.Skill Aegis 2x8GB DDR4 PC4-25600 F4-3200C16D-16GIS
+   511.86 Br за 16 ГБ = 31.99 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d16gis
+129. G.Skill Ripjaws V 16GB DDR4 PC4-25600 F4-3200C16S-16GVK
+   514.34 Br за 16 ГБ = 32.15 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16s16gvk
+130. Kingston 4GB DDR4 SODIMM PC4-25600 KVR32S22S6/4
+   128.70 Br за 4 ГБ = 32.17 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32s22s64
+131. G.Skill Flare X 2x8GB DDR4 PC4-25600 F4-3200C16D-16GFX
+   516.84 Br за 16 ГБ = 32.30 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d16gfx
+132. Kingston ValueRam 4GB DDR4 SO-DIMM PC4-17000 KVR21S15S8/4
+   129.27 Br за 4 ГБ = 32.32 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr21s15s84
+133. G.Skill Ripjaws 16GB DDR4 SODIMM PC4-25600 F4-3200C22S-16GRS
+   517.31 Br за 16 ГБ = 32.33 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c22s16grs
+134. G.Skill Trident Z RGB 2x16GB DDR4 PC4-25600 F4-3200C16D-32GTZR
+   1037.26 Br за 32 ГБ = 32.41 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gtzr
+135. Patriot Viper Steel 2x16GB DDR4 PC4-25600 PVS432G320C6K
+   1040.00 Br за 32 ГБ = 32.50 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs432g320c6k
+136. Patriot Viper Steel RGB 2x16GB DDR4 PC4-25600 PVSR432G320C6K
+   1041.33 Br за 32 ГБ = 32.54 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr432g320c6k
+137. Patriot Signature Line 16GB DDR4 PC4-25600 PSD416G320081
+   520.87 Br за 16 ГБ = 32.55 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g320081
+138. Patriot Viper Steel 2x8GB DDR4 PC4-25600 PVS416G320C6K
+   521.61 Br за 16 ГБ = 32.60 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g320c6k
+139. G.Skill Trident Z RGB 2x16GB DDR4 PC4-28800 F4-3600C18D-32GTZR
+   1043.40 Br за 32 ГБ = 32.61 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c18d32gtzr
+140. Patriot Viper Elite II 2x8GB PC4-25600 PVE2416G320C8K
+   522.96 Br за 16 ГБ = 32.69 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2416g320c8k
+141. Kingston FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BBK2/32
+   1050.00 Br за 32 ГБ = 32.81 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bbk232
+142. G.Skill Ripjaws V 32GB DDR4 PC4-25600 F4-3200C16S-32GVK
+   1050.00 Br за 32 ГБ = 32.81 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16s32gvk
+143. G.Skill Ripjaws V 2x16GB DDR4 PC4-28800 F4-3600C16D-32GVKC
+   1050.50 Br за 32 ГБ = 32.83 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16d32gvkc
+144. AMD Radeon R9 Gamer Series 16GB DDR4 PC4-25600 R9416G3206U2S-UO
+   526.29 Br за 16 ГБ = 32.89 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9416g3206u2suo
+145. Patriot Viper Steel 2x8GB DDR4 PC4-28800 PVS416G360C8K
+   526.38 Br за 16 ГБ = 32.90 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g360c8k
+146. G.Skill Trident Z Neo 2x16GB DDR4 PC4-28800 F4-3600C18D-32GTZN
+   1054.58 Br за 32 ГБ = 32.96 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c18d32gtzn
+147. AMD Radeon R7 Performance 8GB DDR4 SODIMM PC4-19200 R748G2400S2S-U
+   263.72 Br за 8 ГБ = 32.97 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r748g2400s2su
+148. G.Skill Ripjaws V 2x8GB DDR4 PC4-28800 F4-3600C16D-16GVKC
+   528.47 Br за 16 ГБ = 33.03 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16d16gvkc
+149. Samsung 16GB DDR4 PC4-25600 M378A2G43AB3-CWE
+   528.85 Br за 16 ГБ = 33.05 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m378a2g43ab3cwe
+150. Foxline 16GB DDR4 3200 МГц FL3200D4U22-16GSE
+   534.46 Br за 16 ГБ = 33.40 Br/ГБ
+   https://catalog.onliner.by/dram/foxline/fl3200d4u2216gse
+151. Patriot Viper Steel 32GB DDR4 SODIMM PC4-21300 PVS432G266C8S
+   1070.52 Br за 32 ГБ = 33.45 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs432g266c8s
+152. Kingston 8GB DDR4 PC4-19200 [KVR24N17S8/8]
+   268.89 Br за 8 ГБ = 33.61 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr24n17s88
+153. Patriot Viper Elite II 2x8GB PC4-28800 PVE2416G360C0K
+   538.94 Br за 16 ГБ = 33.68 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2416g360c0k
+154. Patriot 8GB DDR4 PC4-19200 [PSD48G240081]
+   269.89 Br за 8 ГБ = 33.74 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g240081
+155. Foxline 32GB DDR4 PC4-25600 FL3200D4U22-32G
+   1079.67 Br за 32 ГБ = 33.74 Br/ГБ
+   https://catalog.onliner.by/dram/foxline/fl3200d4u2232g
+156. AMD Radeon R7 Performance 4GB DDR4 PC4-21300 R7S44G2606U1S
+   135.87 Br за 4 ГБ = 33.97 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7s44g2606u1s
+157. GOODRAM 16GB DDR4 PC4-21300 GR2666D464L19/16G
+   547.21 Br за 16 ГБ = 34.20 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2666d464l1916g
+158. G.Skill Trident Z Neo 2x16GB DDR4 PC4-25600 F4-3200C16D-32GTZN
+   1095.87 Br за 32 ГБ = 34.25 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gtzn
+159. Patriot Signature Line 4GB DDR4 PC4-21300 PSD44G266681
+   137.00 Br за 4 ГБ = 34.25 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd44g266681
+160. Silicon-Power 8GB DDR4 PC4-21300 SP008GBLFU266B02
+   274.05 Br за 8 ГБ = 34.26 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp008gblfu266b02
+161. Crucial 16GB DDR4 SODIMM PC4-25600 CT16G4SFRA32A
+   549.43 Br за 16 ГБ = 34.34 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct16g4sfra32a
+162. Patriot Viper Steel 32GB DDR4 PC4-28800 PVS432G360C8
+   1100.94 Br за 32 ГБ = 34.40 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs432g360c8
+163. G.Skill Trident Z Neo 2x16GB DDR4 PC4-28800 F4-3600C16D-32GTZNC
+   1107.26 Br за 32 ГБ = 34.60 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16d32gtzn
+164. Patriot Signature Premium Line 2x16GB DDR4 PC4-25600 PSP432G3200KH1
+   1109.92 Br за 32 ГБ = 34.69 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp432g3200kh1
+165. Patriot Signature Line 16GB DDR4 PC4-21300 PSD416G266681
+   556.88 Br за 16 ГБ = 34.80 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g266681
+166. AMD Radeon R7 Performance 16GB DDR4 PC4-21300 R7S416G2606U2S
+   557.43 Br за 16 ГБ = 34.84 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r7s416g2606u2s
+167. Patriot Signature Line 4GB DDR4 SODIMM PC4-19200 [PSD44G240081S]
+   140.88 Br за 4 ГБ = 35.22 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd44g240081s
+168. G.Skill Trident Z RGB 2x16GB DDR4 PC4-28800 F4-3600C16D-32GTZRC
+   1130.82 Br за 32 ГБ = 35.34 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16d32gtzr
+169. G.Skill Trident Z 2x16GB DDR4 PC4-25600 F4-3200C16D-32GTZ
+   1134.89 Br за 32 ГБ = 35.47 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gtz
+170. ADATA Premier 8GB DDR4 PC4-25600 AD4U32008G22-BGN
+   284.29 Br за 8 ГБ = 35.54 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ad4u32008g22bgn
+171. Crucial 8GB DDR4 PC4-25600 CT8G4DFRA32A
+   284.59 Br за 8 ГБ = 35.57 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct8g4dfra32a
+172. Patriot Viper Elite II 32GB PC4-28800 PVE2432G360C0
+   1149.02 Br за 32 ГБ = 35.91 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2432g360c0
+173. G.Skill Trident Z RGB 2x8GB DDR4 PC4-28800 F4-3600C16D-16GTZRC
+   574.84 Br за 16 ГБ = 35.93 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16dgtzr
+174. ADATA Premier 8GB DDR4 SODIMM PC4-21300 AD4S26668G19-SGN
+   287.99 Br за 8 ГБ = 36.00 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ad4s26668g19sgn
+175. G.Skill Trident Z Neo 2x8GB DDR4 PC4-28800 F4-3600C18D-16GTZN
+   576.27 Br за 16 ГБ = 36.02 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c18d16gtzn
+176. G.Skill Trident Z 2x16GB DDR4 PC4-25600 F4-3200C16D-32GTZKW
+   1153.30 Br за 32 ГБ = 36.04 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gtkw
+177. Apacer 8GB DDR4 SODIMM PC4-21300 AS08GGB26CQYBGH
+   288.34 Br за 8 ГБ = 36.04 Br/ГБ
+   https://catalog.onliner.by/dram/apacer/as08ggb26cqybgh
+178. Patriot 8GB DDR4 SODIMM PS4-17000 [PSD48G213381S]
+   288.57 Br за 8 ГБ = 36.07 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g213381s
+179. G.Skill Trident Z RGB 2x8GB DDR4 PC4-28800 F4-3600C18D-16GTZR
+   577.90 Br за 16 ГБ = 36.12 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43608d16gtzr
+180. G.Skill Trident Z RGB 2x8GB DDR4 PC4-25600 F4-3200C16D-16GTZR
+   581.64 Br за 16 ГБ = 36.35 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d16gtzr
+181. G.Skill Ripjaws V 2x8GB DDR4 PC4-32000 F4-4000C18D-16GVK
+   581.68 Br за 16 ГБ = 36.35 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f44000c18d16gvk
+182. G.Skill Trident Z Neo 2x8GB DDR4 PC4-25600 F4-3200C16D-16GTZN
+   584.19 Br за 16 ГБ = 36.51 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d16gtzn
+183. Kingston ValueRAM 16GB DDR4 SODIMM PC4-21300 KVR26S19S8/16
+   584.48 Br за 16 ГБ = 36.53 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr26s19s816
+184. Patriot Signature Line 2x4GB DDR4 PC4-21300 PSD48G2666K
+   295.10 Br за 8 ГБ = 36.89 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g2666k
+185. G.Skill Trident Z Neo 2x8GB DDR4 PC4-28800 F4-3600C16D-16GTZNC
+   590.82 Br за 16 ГБ = 36.93 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16d16gtzn
+186. Crucial 32GB DDR4 SODIMM PC4-25600 CT32G4SFD832A
+   1183.78 Br за 32 ГБ = 36.99 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct32g4sfd832a
+187. Patriot Signature Premium Line 8GB DDR4 PC4-25600 PSP48G320081H1
+   296.65 Br за 8 ГБ = 37.08 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp48g320081h1
+188. ADATA 8GB DDR4 SODIMM PC4-21300 AD4S26668G19-BGN
+   297.89 Br за 8 ГБ = 37.24 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ad4s26668g19bgn
+189. Micron 4GB DDR4 SODIMM PC4-19200 MTA4ATF51264HZ-2G3B1
+   149.00 Br за 4 ГБ = 37.25 Br/ГБ
+   https://catalog.onliner.by/dram/micron/mta4atf51264hz2g
+190. Kingston FURY Beast 2x16GB DDR4 PC4-28800 KF436C18BBK2/32
+   1200.00 Br за 32 ГБ = 37.50 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf436c18bbk232
+191. Patriot Signature Line 16GB DDR4 PC4-19200 [PSD416G24002]
+   605.46 Br за 16 ГБ = 37.84 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd416g24002
+192. Crucial 8GB DDR4 PC4-25600 CT8G4DFS832A
+   304.32 Br за 8 ГБ = 38.04 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct8g4dfs832a
+193. HyperX Fury 8GB DDR4 PC4-21300 HX426C16FB2/8
+   304.95 Br за 8 ГБ = 38.12 Br/ГБ
+   https://catalog.onliner.by/dram/hyperx/hx426c16fb28
+194. Patriot Viper Elite II 8GB PC4-21300 PVE248G266C6
+   304.95 Br за 8 ГБ = 38.12 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve248g266c6
+195. Crucial 32GB DDR4 PC4-25600 CT32G4DFD832A
+   1221.42 Br за 32 ГБ = 38.17 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct32g4dfd832a
+196. AMD Radeon R9 Gamer Series 16GB DDR4 PC4-25600 R9S416G3206U2S
+   611.35 Br за 16 ГБ = 38.21 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r9s416g3206u2s
+197. Patriot Viper Steel RGB 2x16GB DDR4 PC4-28800 PVSR432G360C0K
+   1224.39 Br за 32 ГБ = 38.26 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr432g360c0k
+198. G.Skill Trident Z RGB 2x8GB DDR4 PC4-32000 F4-4000C18D-16GTZRB
+   615.58 Br за 16 ГБ = 38.47 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f44000c18d16tzr
+199. Patriot Viper Steel 2x32GB DDR4 PC4-25600 PVS464G320C6K
+   2463.83 Br за 64 ГБ = 38.50 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs464g320c6k
+200. Patriot Signature Line 4GB SODIMM DDR4 PC4-21300 PSD44G266681S
+   154.38 Br за 4 ГБ = 38.59 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd44g266681s
+201. Corsair Vengeance 2x8GB DDR4 SO-DIMM PC4-19200 [CMSX16GX4M2A2400C16]
+   625.27 Br за 16 ГБ = 39.08 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmsx16gx4m2a2416
+202. Samsung 32GB DDR4 SODIMM PC4-25600 M471A4G43AB1-CWE
+   1250.54 Br за 32 ГБ = 39.08 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m471a4g43ab1cwe
+203. Kingston ValueRAM 8GB DDR4 PC4-25600 KVR32N22S8/8
+   312.73 Br за 8 ГБ = 39.09 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32n22s88
+204. Crucial 4GB DDR4 PC4-21300 CT4G4DFS8266
+   156.40 Br за 4 ГБ = 39.10 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct4g4dfs8266
+205. G.Skill Ripjaws V 2x8GB DDR4 PC4-28800 F4-3600C19D-16GVRB
+   626.97 Br за 16 ГБ = 39.19 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c19d16gvrb
+206. Kingston ValueRam 8GB DDR4 PC4-17000 SO-DIMM [KVR21S15S8/8]
+   313.79 Br за 8 ГБ = 39.22 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr21s15s88
+207. Kingston ValueRAM 16GB DDR4 PC4-25600 KVR32N22S8/16
+   628.47 Br за 16 ГБ = 39.28 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32n22s816
+208. Patriot Signature Premium Line 2x16GB DDR4 PC4-21300 PSP432G2666KH1
+   1260.00 Br за 32 ГБ = 39.38 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp432g2666kh1
+209. Team Elite 4GB DDR4 PC4-21300 TED44G2666C1901
+   157.65 Br за 4 ГБ = 39.41 Br/ГБ
+   https://catalog.onliner.by/dram/team/ted44g2666c1901
+210. G.Skill Trident Z RGB 2x16GB DDR4 PC4-32000 F4-4000C18D-32GTZR
+   1265.41 Br за 32 ГБ = 39.54 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f44000c18d32gtzr
+211. Patriot Viper Steel 8GB DDR4 SODIMM PC4-19200 PVS48G240C5S
+   316.91 Br за 8 ГБ = 39.61 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs48g240c5s
+212. G.Skill Ripjaws V 2x16GB DDR4 PC4-32000 F4-4000C18D-32GVK
+   1269.04 Br за 32 ГБ = 39.66 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f44000c18d32gvk
+213. AFOX 16GB DDR4 SODIMM PC4-21300 AFSD416FS1P
+   636.56 Br за 16 ГБ = 39.78 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afsd416fs1p
+214. G.Skill Ripjaws V 2x32GB DDR4 PC4-28800 F4-3600C18D-64GVK
+   2550.00 Br за 64 ГБ = 39.84 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c18d64gvk
+215. Kingston 32GB DDR4 SODIMM PC4-25600 KVR32S22D8/32
+   1282.57 Br за 32 ГБ = 40.08 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32s22d832
+216. Silicon-Power 16ГБ DDR4 SODIMM 2666 МГц SP016GBSFU266X02
+   641.58 Br за 16 ГБ = 40.10 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp016gbsfu266x02
+217. Patriot Viper Elite II 2x16GB PC4-25600 PVE2432G320C8K
+   1292.00 Br за 32 ГБ = 40.38 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2432g320c8k
+218. Patriot Signature Premium Line 2x8GB DDR4 PC4-21300 PSP416G2666KH1
+   648.14 Br за 16 ГБ = 40.51 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp416g2666kh1
+219. Kingston FURY Beast 2x8GB DDR4 PC4-25600 KF432C16BBK2/16
+   650.00 Br за 16 ГБ = 40.62 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kingkf432c16bbk2
+220. G.Skill Ripjaws V 2x8GB DDR4 PC4-25600 F4-3200C16D-16GVGB
+   650.81 Br за 16 ГБ = 40.68 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d16gvgb
+221. Apacer 8GB DDR4 SODIMM PC4-25600 AS08GGB32CSYBGH
+   326.05 Br за 8 ГБ = 40.76 Br/ГБ
+   https://catalog.onliner.by/dram/apacer/as08ggb32csybgh
+222. Patriot Viper Steel 2x16GB DDR4 PC4-28800 PVS432G360C8K
+   1313.00 Br за 32 ГБ = 41.03 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs432g360c8k
+223. Patriot Signature Premium Line 32GB DDR4 PC4-25600 PSP432G32002H1
+   1313.00 Br за 32 ГБ = 41.03 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp432g32002h1
+224. Samsung 16GB DDR4 SODIMM PC4-25600 M471A2K43DB1-CWE
+   656.53 Br за 16 ГБ = 41.03 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m471a2k43db1cwe
+225. GOODRAM 16GB DDR4 SODIMM PC4-21300 GR2666S464L19/16G
+   658.83 Br за 16 ГБ = 41.18 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2666s464l1916g
+226. Patriot Viper Elite II 2x8GB PC4-32000 PVE2416G400C0K
+   659.54 Br за 16 ГБ = 41.22 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2416g400c0k
+227. Kingston FURY Impact 32GB DDR4 SODIMM PC4-25600 KF432S20IB/32
+   1322.95 Br за 32 ГБ = 41.34 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432s20ib32
+228. Patriot Viper Steel 16GB DDR4 SODIMM PC4-19200 PVS416G240C5S
+   661.91 Br за 16 ГБ = 41.37 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g240c5s
+229. G.Skill Ripjaws V 2x32GB DDR4 PC4-25600 F4-3200C16D-64GVK
+   2650.00 Br за 64 ГБ = 41.41 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d64gvk
+230. Crucial 8GB DDR4 SODIMM PC4-25600 CT8G4SFRA32A
+   331.36 Br за 8 ГБ = 41.42 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct8g4sfra32a
+231. Kingston ValueRAM 8GB DDR4 PC4-25600 KVR32N22S6/8
+   331.61 Br за 8 ГБ = 41.45 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32n22s68
+232. Kingston FURY Beast 8GB DDR4 PC4-28800 KF436C17BB/8
+   334.52 Br за 8 ГБ = 41.81 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf436c17bb8
+233. Patriot Viper Steel RGB 8GB DDR4 PC4-28800 PVSR48G360C0
+   334.54 Br за 8 ГБ = 41.82 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr48g360c0
+234. Kingston FURY Beast 16GB DDR4 PC4-25600 KF432C16BB/16
+   670.18 Br за 16 ГБ = 41.89 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bb16
+235. GOODRAM 16GB DDR4 SODIMM PC4-25600 GR3200S464L22/16G
+   670.69 Br за 16 ГБ = 41.92 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr3200s464l2216g
+236. AMD Radeon R7 Performance 4GB PC4-17000 R744G2133U1S-U
+   168.17 Br за 4 ГБ = 42.04 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2133u1su
+237. Patriot Viper Steel 2x8GB DDR4 PC4-29800 PVS416G373C7K
+   673.08 Br за 16 ГБ = 42.07 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g373c7k
+238. GOODRAM 16GB DDR4 PC4-19200 GR2400D464L17/16G
+   673.88 Br за 16 ГБ = 42.12 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2400d464l1716g
+239. Patriot Viper Steel 2x32GB DDR4 PC4-28800 PVS464G360C8K
+   2695.68 Br за 64 ГБ = 42.12 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs464g360c8k
+240. Patriot Signature Line 32GB DDR4 PC4-21300 PSD432G26662
+   1348.76 Br за 32 ГБ = 42.15 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd432g26662
+241. AMD Radeon R7 4GB DDR4 PC4-19200 (R744G2400U1S)
+   168.71 Br за 4 ГБ = 42.18 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2400u1s
+242. Silicon-Power 16ГБ DDR4 3200МГц SP016GBSFU320F02
+   677.00 Br за 16 ГБ = 42.31 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp016gbsfu320f02
+243. Patriot Viper Steel RGB 2x8GB DDR4 PC4-28800 PVSR416G360C0K
+   680.26 Br за 16 ГБ = 42.52 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr416g360c0k
+244. Kingston FURY Beast 16GB DDR4 PC4-25600 KF432C16BB1/16
+   681.73 Br за 16 ГБ = 42.61 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bb116
+245. AFOX 16GB DDR4 SODIMM PC4-25600 AFSD416PS1P
+   683.00 Br за 16 ГБ = 42.69 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afsd416ps1p
+246. G.Skill Ripjaws V 2x16GB DDR4 PC4-25600 [F4-3200C16D-32GVK]
+   1370.00 Br за 32 ГБ = 42.81 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gvk
+247. Silicon-Power 32GB DDR4 PC4-25600 SP032GBLFU320X02
+   1371.00 Br за 32 ГБ = 42.84 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp032gblfu320x02
+248. GOODRAM 16GB DDR4 PC4-25600 GR3200D464L22/16G
+   688.00 Br за 16 ГБ = 43.00 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr3200d464l2216g
+249. G.Skill Trident Z RGB 2x8GB DDR4 PC4-28800 F4-3600C16D-16GTZR
+   689.95 Br за 16 ГБ = 43.12 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16d16gtzr
+250. Samsung 16GB DDR4 PC4-25600 M378A2K43EB1-CWE
+   690.16 Br за 16 ГБ = 43.13 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m378a2k43eb1cwe
+251. Kingston FURY Beast 4x8GB DDR4 PC4-25600 KF432C16BBK4/32
+   1382.62 Br за 32 ГБ = 43.21 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bbk432
+252. Patriot Signature Premium Line 2x8GB DDR4 PC4-25600 PSP416G3200KH1
+   692.37 Br за 16 ГБ = 43.27 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp416g3200kh1
+253. Kingston FURY Beast 2x16GB DDR4 PC4-25600 KF432C16BB1K2/32
+   1398.12 Br за 32 ГБ = 43.69 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kingkf432c16bb1k
+254. Kingston FURY Beast 2x8GB DDR4 PC4-28800 KF436C17BBK2/16
+   700.00 Br за 16 ГБ = 43.75 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf436c17bbk216
+255. Patriot Viper Elite II 8GB PC4-25600 PVE248G320C8
+   350.13 Br за 8 ГБ = 43.77 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve248g320c8
+256. Infortrend 4GB DDR4 PC4-19200 DDR4RECMC-0010
+   175.12 Br за 4 ГБ = 43.78 Br/ГБ
+   https://catalog.onliner.by/dram/infortrend/ddr4recmc0010
+257. Kingston ValueRAM 16GB DDR4 PC4-25600 KVR32N22D8/16
+   702.27 Br за 16 ГБ = 43.89 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32n22d816
+258. Kingston FURY Beast 32GB DDR4 PC4-28800 KF436C18BB/32
+   1408.95 Br за 32 ГБ = 44.03 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf436c18bb32
+259. Patriot Viper Elite II 16GB PC4-32000 PVE2416G400C0
+   710.28 Br за 16 ГБ = 44.39 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2416g400c0
+260. Silicon-Power 32ГБ DDR4 SODIMM 3200 МГц SP032GBSFU320X02
+   1423.00 Br за 32 ГБ = 44.47 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp032gbsfu320x02
+261. Kingston FURY Beast 4x16GB DDR4 PC4-28800 KF436C18BBK4/64
+   2850.00 Br за 64 ГБ = 44.53 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf436c18bbk464
+262. Kingston FURY Beast 4x16GB DDR4 PC4-25600 KF432C16BB1K4/64
+   2855.05 Br за 64 ГБ = 44.61 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bb1k464
+263. G.Skill Aegis 2x16GB DDR4 PC4-24000 F4-3000C16D-32GISB
+   1428.00 Br за 32 ГБ = 44.62 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43000c16d32gisb
+264. Kingston ValueRAM 32GB DDR4 PC4-25600 KVR32N22D8/32
+   1430.00 Br за 32 ГБ = 44.69 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32n22d832
+265. Kingston 16GB DDR4 SODIMM PC4-25600 KVR32S22S8/16
+   718.28 Br за 16 ГБ = 44.89 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32s22s816
+266. Kingston FURY Beast 8GB DDR4 PC4-25600 KF432C16BB/8
+   359.36 Br за 8 ГБ = 44.92 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bb8
+267. Patriot Viper Steel RGB 2x32GB DDR4 PC4-28800 PVSR464G360C0K
+   2901.89 Br за 64 ГБ = 45.34 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr464g360c0k
+268. Kingston 16GB DDR4 SODIMM PC4-25600 KVR32S22D8/16
+   730.57 Br за 16 ГБ = 45.66 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32s22d816
+269. HP 64GB DDR4 PC4-19200 [805358-B21]
+   2924.36 Br за 64 ГБ = 45.69 Br/ГБ
+   https://catalog.onliner.by/dram/hp/805358b21
+270. ADATA XPG Spectrix D41 RGB 2x16GB DDR4 PC4-25600 AX4U320016G16A-DT41
+   1467.18 Br за 32 ГБ = 45.85 Br/ГБ
+   https://catalog.onliner.by/dram/adata/spextd41rgb216
+271. Kingston 8GB DDR4 SODIMM PC4-25600 KVR32S22S8/8
+   367.59 Br за 8 ГБ = 45.95 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32s22s88
+272. Patriot Viper Steel RGB 2x8GB DDR4 PC4-25600 PVSR416G320C8K
+   737.04 Br за 16 ГБ = 46.06 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr416g320c8k
+273. G.Skill Ripjaws V 2x8GB DDR4 PC4-28800 F4-3600C18D-16GVK
+   744.00 Br за 16 ГБ = 46.50 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c18d16gvk
+274. ADATA XPG Spectrix D41 RGB 2x8GB DDR4 PC4-25600 AX4U32008G16A-DT41
+   744.36 Br за 16 ГБ = 46.52 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ax4u32008g16adt4
+275. QUMO 8GB DDR4 SODIMM PC4-21300 QUM4S-8G2666P19
+   373.87 Br за 8 ГБ = 46.73 Br/ГБ
+   https://catalog.onliner.by/dram/qumo/qum4s8g2666p19
+276. Silicon-Power 16GB DDR4 PC4-25600 SP016GBLFU320X02
+   755.10 Br за 16 ГБ = 47.19 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp016gblfu320x02
+277. Kingston FURY Beast 16GB DDR4 PC4-28800 KF436C18BB/16
+   760.00 Br за 16 ГБ = 47.50 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf436c18bb16
+278. Kingston FURY Beast 16GB DDR4 PC4-25600 KF432C16BB1/16WP
+   760.38 Br за 16 ГБ = 47.52 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bb116wp
+279. Patriot Viper Elite II 8GB PC4-28800 PVE248G360C0
+   381.50 Br за 8 ГБ = 47.69 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve248g360c0
+280. Kingston FURY Impact 2x32GB DDR4 SODIMM PC4-25600 KF432S20IBK2/64
+   3054.75 Br за 64 ГБ = 47.73 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432s20ibk264
+281. Transcend JetRam 32GB DDR4 SODIMM PC4-25600 JM3200HSE-32G
+   1528.00 Br за 32 ГБ = 47.75 Br/ГБ
+   https://catalog.onliner.by/dram/transcend/jm3200hse32g
+282. Silicon-Power 16GB DDR4 2666 МГц SP016GBLFU266X02
+   767.58 Br за 16 ГБ = 47.97 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp016gblfu266x02
+283. Kingston FURY Beast 32GB DDR4 PC4-25600 KF432C16BB/32
+   1537.43 Br за 32 ГБ = 48.04 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kingkf432c16bb32
+284. Patriot Signature Line 4GB DDR4 PC4-21300 PSD44G266681H
+   192.71 Br за 4 ГБ = 48.18 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd44g266681h
+285. Kingston FURY Impact 8GB DDR4 SODIMM PC4-25600 KF432S20IB/8
+   386.26 Br за 8 ГБ = 48.28 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432s20ib8
+286. Patriot Signature Premium Line 16GB DDR4 PC4-21300 PSP416G26662H1
+   777.29 Br за 16 ГБ = 48.58 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp416g26662h1
+287. Kingston FURY Beast 16GB DDR4 PC4-21300 KF426C16BB/16
+   777.48 Br за 16 ГБ = 48.59 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf426c16bb16
+288. Patriot Viper Steel RGB 2x16GB DDR4 PC4-21300 PVSR432G320C8K
+   1555.00 Br за 32 ГБ = 48.59 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr432g320c8k
+289. ADATA 32GB DDR4 PC4-25600 AD4U320032G22-SGN
+   1567.52 Br за 32 ГБ = 48.98 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ad4u320032g22sgn
+290. Patriot Viper Elite II 16GB PC4-25600 PVE2416G320C8
+   784.66 Br за 16 ГБ = 49.04 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2416g320c8
+291. G.Skill Aegis 16GB DDR4 PC4-21300 F4-2666C19S-16GIS
+   787.00 Br за 16 ГБ = 49.19 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f42666c19s16gis
+292. Kingston FURY Impact 2x8GB DDR4 SODIMM PC4-25600 KF432S20IBK2/16
+   791.94 Br за 16 ГБ = 49.50 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432s20ibk216
+293. AFOX 16GB DDR4 PC4-19200 AFLD416ES1P
+   798.34 Br за 16 ГБ = 49.90 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld416es1p
+294. Corsair Vengeance LPX 2x16GB DDR4 PC4-24000 CMK32GX4M2D3000C16
+   1612.00 Br за 32 ГБ = 50.38 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk32gx4m2d3000c
+295. ADATA XPG GAMMIX D10 8GB DDR4 PC4-25600 AX4U32008G16A-SB10
+   403.19 Br за 8 ГБ = 50.40 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ax4u32008g16asb1
+296. AFOX 16GB DDR4 PC4-25600 AFLD416PS1P
+   808.52 Br за 16 ГБ = 50.53 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld416ps1p
+297. Kingston ValueRAM 4GB DDR4 PC4-25600 KVR32N22S6/4
+   202.74 Br за 4 ГБ = 50.69 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kvr32n22s64
+298. GOODRAM IRDM X 16GB DDR4 PC4-25600 IR-X3200D464L16A/16G
+   819.08 Br за 16 ГБ = 51.19 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/x3200d464l16a16g
+299. Corsair Vengeance LPX 2x16GB DDR4 PC4-19200 [CMK32GX4M2A2400C14]
+   1640.00 Br за 32 ГБ = 51.25 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk32gx4m2a2400c
+300. AFOX 16GB DDR4 PC4-21300 AFLD416FS1P
+   821.63 Br за 16 ГБ = 51.35 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld416fs1p
+301. Patriot Viper Steel RGB 8GB DDR4 PC4-25600 PVSR48G320C8
+   415.98 Br за 8 ГБ = 52.00 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr48g320c8
+302. Samsung 8GB DDR4 PC4-25600 M378A1K43EB2-CWED0
+   419.00 Br за 8 ГБ = 52.38 Br/ГБ
+   https://catalog.onliner.by/dram/samsung/m378a1k43eb2cwed
+303. Corsair Vengeance RGB PRO 2x16GB DDR4 PC4-25600 CMW32GX4M2E3200C16
+   1703.00 Br за 32 ГБ = 53.22 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmw32gx4m2e32001
+304. Kingston FURY Impact 16GB DDR4 SODIMM PC4-25600 KF432S20IB/16
+   858.47 Br за 16 ГБ = 53.65 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432s20ib16
+305. Lexar 16GB DDR4 PC4-25600 LD4AU016G-B3200GSST
+   864.00 Br за 16 ГБ = 54.00 Br/ГБ
+   https://catalog.onliner.by/dram/lexar/ld4au016gb3200gs
+306. Patriot Viper Steel RGB 2x16GB DDR4 PC4-28800 PVSR432G360C8K
+   1732.00 Br за 32 ГБ = 54.12 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr432g360c8k
+307. GOODRAM 16GB DDR4 SODIMM PC4-25600 GR3200S464L22S/16G
+   869.00 Br за 16 ГБ = 54.31 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr3200s464l22s16
+308. Patriot Viper Steel 2x8GB DDR4 PC4-28800 PVS416G360C7K
+   880.60 Br за 16 ГБ = 55.04 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs416g360c7k
+309. Kingston FURY Beast 4x8GB DDR4 PC4-28800 KF436C17BBK4/32
+   1782.56 Br за 32 ГБ = 55.70 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf436c17bbk432
+310. Patriot Viper Steel RGB 32GB DDR4 PC4-25600 PVSR432G320C8
+   1801.04 Br за 32 ГБ = 56.28 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr432g320c8
+311. Silicon-Power 8GB DDR4 PC4-25600 SP008GBLFU320X02
+   456.53 Br за 8 ГБ = 57.07 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp008gblfu320x02
+312. Corsair Vengeance LPX 2x8GB DDR4 PC4-17000 [CMK16GX4M2A2133C13]
+   920.32 Br за 16 ГБ = 57.52 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m2a2133c
+313. GOODRAM IRDM Pro 2x16GB DDR4 PC4-28800 IRP-K3600D4V64L18/32GDC
+   1861.00 Br за 32 ГБ = 58.16 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/irpk3600d4v64l18
+314. GOODRAM IRDM Pro 2x8GB DDR4 PC4-28800 IRP-K3600D4V64L18S/16GDC
+   937.58 Br за 16 ГБ = 58.60 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/irdmpro2x8288
+315. GOODRAM 8GB DDR4 PC4-19200 [GR2400D464L17S/8G]
+   470.13 Br за 8 ГБ = 58.77 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2400d464l17s8
+316. Patriot Viper Steel RGB 2x8GB DDR4 PC4-25600 PVSR416G320C6K
+   941.00 Br за 16 ГБ = 58.81 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvsr416g320c6k
+317. Corsair Value Select 16GB DDR4 PC4-21300 CMV16GX4M1A2666C18
+   942.00 Br за 16 ГБ = 58.88 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmv16gx4m1a2666c
+318. Patriot Signature 8GB DDR4 PC4-19200 [PSD48G240081H]
+   473.97 Br за 8 ГБ = 59.25 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g240081h
+319. GOODRAM IRDM X 2x8GB DDR4 PC4-25600 IR-X3200D464L16SA/16GDC
+   949.56 Br за 16 ГБ = 59.35 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/x3200d464l16sa16
+320. Corsair 16GB DDR4 PC4-17000 [CMV16GX4M1A2133C15]
+   951.00 Br за 16 ГБ = 59.44 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmv16gx4m1a2133c
+321. Kingston 16GB DDR4 SODIMM PC4-25600 KCP432SD8/16
+   962.63 Br за 16 ГБ = 60.16 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kcp432sd816
+322. Kingston FURY Beast 2x32GB DDR4 PC4-25600 KF432C16BBK2/64
+   3853.00 Br за 64 ГБ = 60.20 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bbk264
+323. AMD Radeon R7 Performance 4GB DDR4 PC4-17000 (R744G2133U1S)
+   241.76 Br за 4 ГБ = 60.44 Br/ГБ
+   https://catalog.onliner.by/dram/amd/r744g2133u1s
+324. Corsair Vengeance LPX 16GB DDR4 PC4-25600 CMK16GX4M1E3200C16
+   968.00 Br за 16 ГБ = 60.50 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m1e3201c
+325. GOODRAM 8GB DDR4 SODIMM PC4-21300 GR2666S464L19S/8G
+   484.15 Br за 8 ГБ = 60.52 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2666s464l19s8g
+326. AFOX 8GB DDR4 PC4-21300 AFLD48FH1P
+   488.04 Br за 8 ГБ = 61.01 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld48fh1p
+327. Corsair Vengeance LPX 16GB DDR4 PC4-21300 [CMK16GX4M1A2666C16]
+   978.37 Br за 16 ГБ = 61.15 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m1a2666c
+328. GOODRAM 8GB DDR4 SODIMM PC4-19200 GR2400S464L17S/8G
+   489.77 Br за 8 ГБ = 61.22 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2400s464l17s8g
+329. GOODRAM 8GB DDR4 PC4-21300 GR2666D464L19S/8G
+   490.15 Br за 8 ГБ = 61.27 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2666d464l19s8g
+330. Patriot Signature Line 8GB DDR4 SODIMM PC4-19200 [PSD48G240081S]
+   496.01 Br за 8 ГБ = 62.00 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psd48g240081s
+331. G.Skill Value 32GB DDR4 PC4-21300 F4-2666C19S-32GNT
+   1998.00 Br за 32 ГБ = 62.44 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f42666c19s32gnt
+332. Kingston FURY Beast 2x8GB DDR4 PC4-21300 KF426C16BBK2/16
+   1000.00 Br за 16 ГБ = 62.50 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kingkf426c16bbk2
+333. Patriot Viper Steel 2x4GB DDR4 PC4-25600 PVS48G320C6K
+   510.03 Br за 8 ГБ = 63.75 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs48g320c6k
+334. Team Elite 16GB DDR4 PC4-21300 TED416G2666C1901
+   1023.55 Br за 16 ГБ = 63.97 Br/ГБ
+   https://catalog.onliner.by/dram/team/ted416g2666c1901
+335. Corsair Vengeance 16GB DDR4 SODIMM PC4-19200 CMSX16GX4M1A2400
+   1025.18 Br за 16 ГБ = 64.07 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmsx16gx4m1a2400
+336. Kingston FURY Beast 4x32GB DDR4 PC4-25600 KF432C16BBK4/128
+   8221.00 Br за 128 ГБ = 64.23 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bbk4128
+337. AFOX 8GB DDR4 PC4-19200 AFLD48EH1P
+   514.34 Br за 8 ГБ = 64.29 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld48eh1p
+338. G.Skill Trident Z Royal Elite 4x16GB PC4-28800 F4-3600C16Q-64GTESC
+   4129.70 Br за 64 ГБ = 64.53 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43600c16q64gtes
+339. Silicon-Power 8ГБ DDR4 3200МГц SP008GBSFU320B02
+   518.65 Br за 8 ГБ = 64.83 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp008gbsfu320b02
+340. Corsair ValueSelect 8GB DDR4 PC4-17000 [CMV8GX4M1A2133C15]
+   518.70 Br за 8 ГБ = 64.84 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmv8gx4m1a2133c1
+341. AFOX 8GB DDR4 PC4-19200 AFLD48EK1P
+   526.20 Br за 8 ГБ = 65.78 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld48ek1p
+342. GOODRAM 8GB DDR4 SODIMM PC4-25600 GR3200S464L22S/8G
+   529.43 Br за 8 ГБ = 66.18 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr3200s464l22s8g
+343. G.Skill Ripjaws 8GB DDR4 SODIMM PC4-19200 F4-2400C16S-8GRS
+   531.59 Br за 8 ГБ = 66.45 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f42400c16s8grs
+344. AFOX 8GB DDR4 SODIMM PC4-21300 AFSD48FH1P
+   535.17 Br за 8 ГБ = 66.90 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afsd48fh1p
+345. Corsair Vengeance LPX 16GB DDR4 PC4-24000 CMK16GX4M1D3000C16
+   1073.83 Br за 16 ГБ = 67.11 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m1d3000c
+346. Corsair Vengeance LPX 2x8GB DDR4 PC4-25600 CMK16GX4M2E3200C16
+   1074.00 Br за 16 ГБ = 67.12 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m2e3200c
+347. GOODRAM 8GB DDR4 PC4-25600 GR3200D464L22S/8G
+   538.81 Br за 8 ГБ = 67.35 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr3200d464l22s8g
+348. GOODRAM IRDM X 8GB DDR4 PC4-25600 IR-X3200D464L16SA/8G
+   539.04 Br за 8 ГБ = 67.38 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/irx3200d464l16sa
+349. Silicon-Power 8GB DDR4 PC4-21300 SP008GBLFU266X02
+   546.96 Br за 8 ГБ = 68.37 Br/ГБ
+   https://catalog.onliner.by/dram/siliconpower/sp008gblfu266x02
+350. Kingston 32GB DDR4 3200 МГц KSM32ED8/32HD
+   2255.94 Br за 32 ГБ = 70.50 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/ksm32ed832hd
+351. ADATA XPG GAMMIX D20 2x8GB DDR4 3600 МГц AX4U36008G18I-DCBK20
+   1138.39 Br за 16 ГБ = 71.15 Br/ГБ
+   https://catalog.onliner.by/dram/adata/ax4u36008g18i22
+352. GOODRAM 16GB DDR4 SODIMM PC4-19200 GR2400S464L17/16G
+   1156.00 Br за 16 ГБ = 72.25 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2400s464l1716g
+353. Corsair Vengeance LPX Black 2x8GB DDR4 PC4-21300 [CMK16GX4M2A2666C16]
+   1163.27 Br за 16 ГБ = 72.70 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m2a2666c
+354. G.Skill Ripjaws V 32GB DDR4 PC4-21300 F4-2666C19S-32GVK
+   2330.00 Br за 32 ГБ = 72.81 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f42666c19s32gvk
+355. Patriot Viper Elite II 2x16GB PC4-28800 PVE2464G360C0K
+   2336.31 Br за 32 ГБ = 73.01 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pve2464g360c0k
+356. Lexar 8GB DDR4 PC4-25600 LD4AU008G-B3200GSST
+   585.51 Br за 8 ГБ = 73.19 Br/ГБ
+   https://catalog.onliner.by/dram/lexar/ld4au008gb3200gs
+357. Corsair Vengeance LPX 2x8GB DDR4 PC4-19200 [CMK16GX4M2A2400C16]
+   1172.84 Br за 16 ГБ = 73.30 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/16gx4m2a2400c16
+358. Transcend JetRam 32GB DDR4 PC4-25600 JM3200HLE-32G
+   2366.00 Br за 32 ГБ = 73.94 Br/ГБ
+   https://catalog.onliner.by/dram/transcend/jm3200hle32g
+359. Corsair Vengeance PRO RGB 2x8GB DDR4 PC4-25600 CMW16GX4M2Z3200C16
+   1186.08 Br за 16 ГБ = 74.13 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmw16gx4m2z3200c
+360. Patriot Viper Steel 32GB DDR4 SODIMM PC4-19200 PVS432G240C5S
+   2374.10 Br за 32 ГБ = 74.19 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs432g240c5s
+361. Patriot Signature Premium Line 8GB DDR4 PC4-21300 PSP48G266681H1
+   597.90 Br за 8 ГБ = 74.74 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/psp48g266681h1
+362. G.Skill Trident Z 2x16GB DDR4 PC4-25600 F4-3200C16D-32GTZSW
+   2397.00 Br за 32 ГБ = 74.91 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d32gtzs
+363. Patriot Viper Steel 8GB DDR4 SODIMM PC4-21300 PVS48G266C8S
+   601.46 Br за 8 ГБ = 75.18 Br/ГБ
+   https://catalog.onliner.by/dram/patriot/pvs48g266c8s
+364. Corsair Vengeance 8GB DDR4 SODIMM PC4-19200 CMSX8GX4M1A2400C16
+   604.58 Br за 8 ГБ = 75.57 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmsx8gx4m1a2400c
+365. Corsair Value Select 8GB DDR4 SO-DIMM PC4-17000 [CMSO8GX4M1A2133C15]
+   615.70 Br за 8 ГБ = 76.96 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmso8gx4m1a2133c
+366. Team Vulcan Z 8GB DDR4 PC4-25600 TLZGD48G3200HC16C01
+   617.85 Br за 8 ГБ = 77.23 Br/ГБ
+   https://catalog.onliner.by/dram/team/tlzgd48g3200hc16
+367. Corsair Vengeance LPX 2x8GB DDR4 PC4-24000 CMK16GX4M2D3000C16
+   1239.00 Br за 16 ГБ = 77.44 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m2d3000c
+368. Corsair Value Select 8GB DDR4 PC4-21300 CMV8GX4M1A2666C18
+   620.01 Br за 8 ГБ = 77.50 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmv8gx4m1a2666c1
+369. GOODRAM IRDM Pro 8GB DDR4 PC4-28800 IRP-K3600D4V64L18S/8G
+   624.33 Br за 8 ГБ = 78.04 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/irdmpro8288
+370. Corsair Vengeance LPX 8GB DDR4 PC4-21300 [CMK8GX4M1A2666C16]
+   627.56 Br за 8 ГБ = 78.44 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk8gx4m1a2666c1
+371. G.Skill Trident Z Royal Elite 2x16GB PC4-28800 F4-3600C16D-32GTESC
+   2511.45 Br за 32 ГБ = 78.48 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/3600c16d32gtesc
+372. Transcend JetRam 16GB DDR4 PC4-21300 JM2666HLB-16G
+   1257.59 Br за 16 ГБ = 78.60 Br/ГБ
+   https://catalog.onliner.by/dram/transcend/jm2666hlb16g
+373. G.Skill Trident Z RGB 2x32GB DDR4 PC4-25600 F4-3200C16D-64GTZR
+   5176.28 Br за 64 ГБ = 80.88 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d64gtzr
+374. Corsair Vengeance LPX 2x8GB DDR4 PC4-25600 [CMK16GX4M2B3200C16]
+   1299.00 Br за 16 ГБ = 81.19 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk16gx4m2b3200
+375. Netac Shadow 8GB DDR4 PC4-28800 NTSDD4P36SP-08R
+   656.17 Br за 8 ГБ = 82.02 Br/ГБ
+   https://catalog.onliner.by/dram/netac/ntsdd4p36sp08r
+376. HP 4GB DDR4 PC4-17000 [805667-B21]
+   330.04 Br за 4 ГБ = 82.51 Br/ГБ
+   https://catalog.onliner.by/dram/hp/805667b21
+377. HP 819880-B21 8GB DDR4 PC4-17000
+   678.56 Br за 8 ГБ = 84.82 Br/ГБ
+   https://catalog.onliner.by/dram/hp/819880b21
+378. PNY XLR8 Gaming Epic-X RGB 8GB DDR4 PC4-25600 MD8GD4320016XRGB
+   685.54 Br за 8 ГБ = 85.69 Br/ГБ
+   https://catalog.onliner.by/dram/pny/md8gd4320016xrgb
+379. G.Skill Trident Z 2x8GB DDR4 PC4-25600 F4-3200C16D-16GTZB
+   1466.00 Br за 16 ГБ = 91.62 Br/ГБ
+   https://catalog.onliner.by/dram/gskill/f43200c16d16gtzb
+380. Corsair Value Select 2x8GB DDR4 SO-DIMM PC4-17000 [CMSO16GX4M2A2133C15]
+   1485.00 Br за 16 ГБ = 92.81 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmso16gx4m2a2133
+381. AFOX 4GB DDR4 PC4-19200 AFLD44EK1P
+   375.76 Br за 4 ГБ = 93.94 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld44ek1p
+382. Kingston 8GB DDR4 SODIMM PC4-25600 KCP432SS8/8
+   752.29 Br за 8 ГБ = 94.04 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kcp432ss88
+383. Transcend JetRam 8GB DDR4 PC4-25600 JM3200HLB-8G
+   759.52 Br за 8 ГБ = 94.94 Br/ГБ
+   https://catalog.onliner.by/dram/transcend/jm3200hlb8g
+384. HP 32GB DDR4 PC4-25600 P07646-B21
+   3041.00 Br за 32 ГБ = 95.03 Br/ГБ
+   https://catalog.onliner.by/dram/hp/p07646b21
+385. Kingston 16GB DDR4 PC4-25600 KCP432NS8/16
+   1529.76 Br за 16 ГБ = 95.61 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kcp432ns816
+386. AFOX 4GB DDR4 PC4-21300 AFLD44FK1P
+   393.70 Br за 4 ГБ = 98.42 Br/ГБ
+   https://catalog.onliner.by/dram/afox/afld44fk1p
+387. Corsair Vengeance LPX 8GB DDR4 PC4-24000 CMK8GX4M1D3000C16
+   803.00 Br за 8 ГБ = 100.38 Br/ГБ
+   https://catalog.onliner.by/dram/corsair/cmk8gx4m1d3000c1
+388. HP 8GB DDR4 PC4-17000 [805669-B21]
+   873.12 Br за 8 ГБ = 109.14 Br/ГБ
+   https://catalog.onliner.by/dram/hp/805669b21
+389. Transcend JetRam 8GB DDR4 PC4-25600 JM3200HLG-8G
+   950.59 Br за 8 ГБ = 118.82 Br/ГБ
+   https://catalog.onliner.by/dram/transcend/jm3200hlg8g
+390. GOODRAM 4GB DDR4 PC4-19200 (GR2400D464L17S/4G)
+   482.45 Br за 4 ГБ = 120.61 Br/ГБ
+   https://catalog.onliner.by/dram/goodram/gr2400d464l17s4
+391. HP 4GB DDR4 SO-DIMM PC4-25600 286H5AA
+   497.09 Br за 4 ГБ = 124.27 Br/ГБ
+   https://catalog.onliner.by/dram/hp/286h5aa
+392. Kingston FURY Beast 4GB DDR4 PC4-25600 KF432C16BB/4
+   504.67 Br за 4 ГБ = 126.17 Br/ГБ
+   https://catalog.onliner.by/dram/kingston/kf432c16bb4
+393. Crucial 8GB DDR4 PC4-21300 CT8G4DFRA266
+   1210.27 Br за 8 ГБ = 151.28 Br/ГБ
+   https://catalog.onliner.by/dram/crucial/ct8g4dfra266
+394. Transcend JetRam 16GB DDR4 PC4-25600 JM3200HLB-16G
+   2468.00 Br за 16 ГБ = 154.25 Br/ГБ
+   https://catalog.onliner.by/dram/transcend/jm3200hlb16g
+395. Transcend JetRam 4GB DDR4 PC4-25600 JM3200HLH-4G
+   628.64 Br за 4 ГБ = 157.16 Br/ГБ
+   https://catalog.onliner.by/dram/transcend/jm3200hlh4g
+396. Synology 8GB DDR4 SODIMM PC4-21300 D4ES01-8G
+   1753.93 Br за 8 ГБ = 219.24 Br/ГБ
+   https://catalog.onliner.by/dram/synology/d4es018g
+397. Lenovo 8GB DDR4 PC4-21300 4ZC7A08696
+   2161.00 Br за 8 ГБ = 270.12 Br/ГБ
+   https://catalog.onliner.by/dram/lenovo/4zc7a08696
+398. Synology 4GB DDR4 SODIMM PC4-21300 D4ES01-4G
+   1125.25 Br за 4 ГБ = 281.31 Br/ГБ
+   https://catalog.onliner.by/dram/synology/d4es014g
+399. Synology 16GB DDR4 SODIMM PC4-21300 D4ECSO-2666-16G
+   4573.00 Br за 16 ГБ = 285.81 Br/ГБ
+   https://catalog.onliner.by/dram/synology/d4ecso240016g
+400. Synology 8GB DDR4 PC4-21300 D4EC-2666-8G
+   2453.00 Br за 8 ГБ = 306.62 Br/ГБ
+   https://catalog.onliner.by/dram/synology/d4ec26668g
+401. Synology 4GB DDR4 SODIMM PC4-21300 D4NESO-2666-4G
+   1426.20 Br за 4 ГБ = 356.55 Br/ГБ
+   https://catalog.onliner.by/dram/synology/d4neso26664g
+402. Synology 16GB DDR4 PC4-21300 D4EC-2666-16G
+   8780.38 Br за 16 ГБ = 548.77 Br/ГБ
+   https://catalog.onliner.by/dram/synology/d4ec266616g
