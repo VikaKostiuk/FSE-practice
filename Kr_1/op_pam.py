@@ -1,4 +1,5 @@
 import re
+import os
 import requests
 
 URL = "https://catalog.onliner.by/sdapi/catalog.api/search/dram"
@@ -8,7 +9,7 @@ PARAMS = {
     "dramkit[operation]": "union",
 }
 HEADERS = {"User-Agent": "Mozilla/5.0"}
-
+OUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "result.txt")
 
 def get_products():
     products, page = [], 1
@@ -52,10 +53,13 @@ def main():
 
     result.sort(key=lambda x: x["per_gb"])
 
-    for i, x in enumerate(result[:10], 1):
-        print(f"{i}. {x['name']}")
-        print(f"   {x['price']:.2f} Br за {x['gb']} ГБ = {x['per_gb']:.2f} Br/ГБ")
-        print(f"   {x['url']}")
+    with open(OUT_FILE, "w", encoding="utf-8") as f:
+        f.write(f"Найдено модулей: {len(result)}\n\n")
+        for i, x in enumerate(result, 1):
+            f.write(f"{i}. {x['name']}\n")
+            f.write(f"   {x['price']:.2f} Br за {x['gb']} ГБ = {x['per_gb']:.2f} Br/ГБ\n")
+            f.write(f"   {x['url']}\n")
 
+    print(f"Готово. Модулей: {len(result)}. Результат в файле: {OUT_FILE}")
 
 main()
