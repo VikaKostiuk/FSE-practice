@@ -1,6 +1,8 @@
-import re
 import os
+import re
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 URL = "https://catalog.onliner.by/sdapi/catalog.api/search/dram"
 PARAMS = {
@@ -11,12 +13,31 @@ PARAMS = {
 HEADERS = {"User-Agent": "Mozilla/5.0"}
 OUT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "result.txt")
 
+# Сессия, которая сама повторяет запрос при временных сбоях сервера
+session = requests.Session()
+retry = Retry(total=3, backoff_factor=1, status_forcelist=[429, 500, 502, 503, 504])
+session.mount("https://", HTTPAdapter(max_retries=retry))
+
+
 def get_products():
     products, page = [], 1
     while True:
-        r = requests.get(URL, params={**PARAMS, "page": page}, headers=HEADERS)
-        data = r.json()
+        try:
+            r = session.get(
+                URL,
+                params={**PARAMS, "page": page},
+                headers=HEADERS,
+                timeout=(5, 15),  # 5 с на соединение, 15 с на ответ
+            )
+            r.raise_for_status()
+            data = r.json()
+        except (requests.exceptions.RequestException, ValueError) as e:
+            print(f"Ошибка на странице {page}: {e}")
+            break
+
         products += data["products"]
+        print(f"Страница {page} из {data['page']['last']} загружена")
+
         if page >= data["page"]["last"]:
             break
         page += 1
@@ -33,8 +54,13 @@ def get_capacity_gb(name):
 
 
 def main():
+    products = get_products()
+    if not products:
+        print("Не удалось загрузить ни одного товара, файл не записан.")
+        return
+
     result = []
-    for p in get_products():
+    for p in products:
         price_info = (p.get("prices") or {}).get("price_min")
         if not price_info:
             continue
@@ -61,5 +87,6 @@ def main():
             f.write(f"   {x['url']}\n")
 
     print(f"Готово. Модулей: {len(result)}. Результат в файле: {OUT_FILE}")
+
 
 main()
